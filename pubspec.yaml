@@ -1,0 +1,57 @@
+name: SocialPrivartan
+description: Social Privartan Clean India Mobile App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '^3.6.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+ 
+  firebase_core: ^3.9.0
+  cloud_firestore: ^5.6.0
+  firebase_storage: ^12.3.7
+  google_maps_flutter: ^2.10.0
+  provider: ^6.0.5
+  http: ^1.1.0
+  shared_preferences: ^2.2.1
+  image_picker: ^1.1.2
+  fl_chart: ^0.69.2
+  geolocator: ^13.0.2
+  geocoding: ^3.0.0
+  cupertino_icons: ^1.0.2
+  html: ^0.15.5
+  image_picker_web: ^4.0.0
+  file_picker: ^8.1.7
+  image: ^4.5.2
+  firebase_messaging: ^15.2.0
+  flutter_local_notifications: ^18.0.1
+  google_maps_flutter_web: ^0.5.10
+  image_filter_pro: ^0.1.11
+  latlong2: ^0.9.1
+  flutter_map: ^7.0.2
+  charts_flutter: ^0.12.0
+  cloud_functions: ^5.3.1
+  firebase_auth: ^5.4.1
+  cached_network_image: ^3.4.1
+  permission_handler: ^11.3.1
+  firebase_analytics: ^11.4.1
+  carousel_slider: ^5.0.0
+  share_plus: ^10.1.4
+  flutter_launcher_icons: ^0.14.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - lib/src/splogo.jpg
+flutter_icons:
+  android: true
+
+  image_path: "lib/src/splogo.jpg" 
